@@ -1,6 +1,6 @@
 # Mohamed Emad Eldien
 
-Transmission Engineer at Vodafone Egypt, working on a live mobile network in rotating shifts.
+Telecom Engineer at Vodafone Egypt, working on a live mobile network in rotating shifts.
 
 Learning Python, SQL and REST APIs, with the aim of moving into automation and data work.
 
